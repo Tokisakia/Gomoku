@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>帝王级五子棋决战</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="main-menu">
+        <h1>帝王级五子棋决战</h1>
+        <button id="start-button">Game Start</button>
+        <button id="rules-button">How to Play</button>
+    </div>
+
+    <div id="game-container" class="hidden">
+        <div id="chessboard">
+            </div>
+        <div id="control-panel">
+            <h2>Status</h2>
+            <div id="status-message">Your Turn (Black)</div>
+            <p>Total Steps: <span id="move-count">0</span></p>
+            <button id="restart-button">重新开始</button>
+        </div>
+    </div>
+    
+    <div id="rules-modal" class="hidden">
+        <div class="modal-content">
+            <h2>How to Play</h2>
+            <p>玩家执黑棋，AI 执白棋。先在水平、垂直或对角线方向连成五子者获胜。(Translated by Google)</p>
+            <button id="close-rules-button">关闭</button>
+        </div>
+    </div>
+
+    <audio id="bgm" src="bgm.mp3" loop preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
